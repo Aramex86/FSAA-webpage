@@ -18,7 +18,7 @@ import {
 export const metadata = docPageMetadata({
   title: 'AI agents in FSAA: a contract, checks and procedures',
   description:
-    'How AI agents work on FSAA codebases: AGENTS.md with check markers, the drift-check that keeps docs and code synchronized, step-by-step agent procedures, and the where-ui-goes navigation skill for external agents.',
+    'How AI agents work on FSAA codebases: the AGENTS.md contract, drift-check, and the procedures that keep code and rules in sync.',
   slug: '/agentic',
 });
 

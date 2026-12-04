@@ -1,7 +1,7 @@
 /* docs-agentic — real fragments from the FSAA starter templates (fsaa-next / fsaa-vite).
    Every snippet here mirrors a file that ships in the templates; keep them in sync
    with the templates (the templates are the source of truth). Last sync: 28.10,
-   drift-check v4.6 — code checks run through eslint-plugin-fsaa@0.1.1, the
+   drift-check v4.6 — code checks run through eslint-plugin-fsaa@0.2.0, the
     same rules the templates wire into eslint.config.mjs (v4.4 contributed the
     relative cross-slice resolution; v4.5 the script-policy). */
 

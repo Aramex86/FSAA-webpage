@@ -111,7 +111,7 @@ const traceColumns: Column<TraceRow>[] = [
 ];
 
 export const metadata = docPageMetadata({
-  title: 'Worked example: generic DataTable in shared, business columns in features',
+  title: 'Worked example: shared DataTable, business columns',
   description:
     'A worked accounting-table example: the DataTable stays generic in shared, business columns live in feature config, all business logic in entities.',
   slug: '/example',

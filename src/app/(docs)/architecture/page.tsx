@@ -29,7 +29,7 @@ import/no-restricted-paths: [
 export const metadata = docPageMetadata({
   title: 'Architecture: five layers, import rules',
   description:
-    'FSAA architecture: five layers (app, pages, features, entities, shared), strict import rules, no organisms layer. How boundaries are enforced in review and tooling.',
+    'FSAA architecture: five layers, strict import rules, no organisms layer — and how boundaries are enforced in review and tooling.',
   slug: '/architecture',
 });
 

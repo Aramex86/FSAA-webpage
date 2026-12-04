@@ -8,7 +8,7 @@ import { SITE } from '@/shared/config/site';
 export const metadata = docPageMetadata({
   title: 'FSAA Q&A: hard questions, straight answers',
   description:
-    'The critique round: is FSAA just FSD+Atomic glued together, one maintainer risk, NDA-shrouded production proof, graduation mechanics, Next.js App Router placement, and what adoption honestly costs.',
+    'Hard questions about FSAA, answered straight — is it just FSD + Atomic? One-maintainer risk, the NDA case, and more.',
   slug: '/qa',
 });
 

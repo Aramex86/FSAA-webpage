@@ -17,9 +17,9 @@ shared/ui/molecules/PeriodPicker/
 // features import it via '@/shared/ui/molecules'. Stage 1 code is deleted.`;
 
 export const metadata = docPageMetadata({
-  title: 'The graduation pattern: when UI moves from feature to shared',
+  title: 'Graduation pattern: UI moves from feature to shared',
   description:
-    'The FSAA graduation pattern: features own their UI until it earns sharing. Concrete rules for promoting components from feature code to shared without premature abstraction.',
+    'The graduation pattern: features own their UI until it earns sharing. Rules for moving components to shared/ui without premature abstraction.',
   slug: '/graduation',
 });
 

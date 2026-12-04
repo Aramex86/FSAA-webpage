@@ -7,7 +7,7 @@ import { docPageMetadata } from '@/shared/config/site';
 export const metadata = docPageMetadata({
   title: 'Adopting FSAA in an existing codebase',
   description:
-    'Adoption guide for FSAA: increment rules, review checklist, boundary test for shared, enforcement through lint rules. How to migrate from FSD or Atomic Design without a rewrite.',
+    'Adopting FSAA in an existing codebase: increment rules, review checklist, boundary test, and lint enforcement — no rewrite.',
   slug: '/adoption',
 });
 
