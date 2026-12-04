@@ -1,7 +1,7 @@
-/* docs-cli — real fragments from the published create-fsaa package (0.2.0).
+/* docs-cli — real fragments from the published create-fsaa package (0.2.7).
    The npm registry is the source of truth for these snippets; sync on releases.
    Re-captured live 29.10: v4.6 drift-check delegates code checks to
-   eslint-plugin-fsaa@0.1.1 (wired into the templates' eslint config). */
+   eslint-plugin-fsaa@0.2.0 (wired into the templates' eslint config). */
 
 export const INIT_GREEN = `> FSAA init — Feature-Sliced Atomic Architecture
 

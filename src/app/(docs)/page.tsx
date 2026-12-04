@@ -11,7 +11,7 @@ export const metadata = docPageMetadata({
   absoluteTitle: "FSAA — Where does UI go? FSD + Atomic Design unified",
   title: "FSAA — Feature-Sliced Atomic Architecture",
   description:
-    "FSAA unifies Feature-Sliced Design and Atomic Design and answers the question both leave open: where does UI go? Decision rules, layers, graduation pattern.",
+    "FSAA unifies Feature-Sliced Design and Atomic Design, answering the question both leave open: where does UI go? Rules and layers inside.",
   slug: "/",
 });
 

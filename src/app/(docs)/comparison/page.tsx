@@ -7,7 +7,7 @@ import { crumbFor } from '@/features/docs-registry';
 export const metadata = docPageMetadata({
   title: 'FSAA vs FSD vs Atomic Design vs Bulletproof React',
   description:
-    'Side-by-side comparison: FSAA vs Feature-Sliced Design vs Atomic Design vs Bulletproof React. Where they agree, what FSAA removes (widgets, organisms), what it adds (decision rules).',
+    'Side-by-side: FSAA vs Feature-Sliced Design, Atomic Design and Bulletproof React — what FSAA removes, what it adds.',
   slug: '/comparison',
 });
 

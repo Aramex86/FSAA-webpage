@@ -9,7 +9,7 @@ import { INIT_GREEN, G_OUT, NO_TTY, COMMANDS, type CommandRow } from '@/features
 export const metadata = docPageMetadata({
   title: 'FSAA CLI: npm create fsaa@latest',
   description:
-    'The FSAA CLI scaffolds an app from the official starter templates in one command: npm create fsaa@latest. Zero dependencies, contract drift-check as init proof, and fsaa g to generate canonical slices.',
+    'Scaffold an FSAA app in one command: npm create fsaa@latest — official templates, generators, and the checks they run.',
   slug: '/cli',
 });
 
